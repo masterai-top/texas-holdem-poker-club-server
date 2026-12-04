@@ -1,10 +1,10 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [圖文網站](https://masterai-top.github.io/texas-holdem-poker-club-server/zh-tw/)
 
-# C++ 德州撲克俱樂部推送伺服器原始碼
+# C++ 德州撲克俱樂部原始碼
 
 面向德州撲克俱樂部和多人房間的 C++/Tars 後端服務，重點處理訊息推送、玩家線上狀態、遊戲狀態、房間玩家上報、廣播與維護通知。倉庫的真實產品截圖則說明此服務在俱樂部、私人牌局及多玩法客戶端中的整合場景。
 
-> 公開內容主要是 `PushServer` 與相關協議，不代表完整 Unity 客戶端或全部牌桌服務。畫面功能和可交付模組需另行核驗。
+> 公開內容主要是 `PushServer` 與相關協議，完整 Unity 客戶端或全部牌桌服務。畫面功能和可交付模組需另行核驗。
 
 ## 核心流程
 
@@ -35,9 +35,11 @@
 
 服務使用 C++、Tars Application/Servant、`.tars` 介面、Tars MySQL 和 DBAgent 代理。管理命令包含設定重載、清理線上狀態、每日重置與維護通知。Makefile 依賴倉庫外的 Tars 公共協議與內部模組，建置前須補齊依賴並移除硬編碼部署資訊。
 
-## 聯絡與核驗
+## 聯絡
 
-Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · Email：masterai918@gmail.com
+Telegram：[@xuzongbin001](https://t.me/xuzongbin001) 
+
+Email：masterai918@gmail.com
 
 請依實際交付清單核對功能、相依、授權和法規。本倉庫不保證並發量、完整部署、收益或搜尋排名。
 
