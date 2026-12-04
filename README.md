@@ -1,10 +1,10 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [图文网站](https://masterai-top.github.io/texas-holdem-poker-club-server/)
 
-# C++ 德州扑克俱乐部推送服务器源码
+# C++ 德州扑克俱乐部源码
 
 面向德州扑克俱乐部与多人房间的 C++/Tars 后端服务，重点处理消息推送、玩家在线状态、游戏状态、房间用户上报、广播通知和服务维护通知。仓库还提供产品界面截图，用于说明该服务在俱乐部、私人牌局和多玩法客户端中的集成场景。
 
-> 本仓库公开部分主要是 `PushServer` 及相关协议，并非完整 Unity 客户端或全部游戏服务端。产品截图展示的是集成效果，具体模块、构建依赖与授权应以实际交付清单为准。
+> 本仓库公开部分主要是 `PushServer` 及相关协议，完整 Unity 客户端或全部游戏服务端。产品截图展示的是集成效果，具体模块、构建依赖与授权应以实际交付清单为准。
 
 ## 这个仓库解决什么问题
 
@@ -66,7 +66,10 @@
 
 ## 联系与核验
 
-Telegram：[@xuzongbin001](https://t.me/xuzongbin001) · Email：masterai918@gmail.com
+Telegram：[@xuzongbin001](https://t.me/xuzongbin001) 
+
+
+Email：masterai918@gmail.com
 
 使用前请核对源码范围、依赖、构建、知识产权及当地法规。本仓库不构成并发量、完整部署、收益或搜索排名承诺。
 
